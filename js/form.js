@@ -1,7 +1,10 @@
 function init() {
-  window.onbeforeunload = function(){
-    document.getElementById("contact-form").reset();;
-};
+  window.onbeforeunload = function () {
+    const contactForm = document.getElementById("contact-form");
+    if (contactForm) {
+      contactForm.reset();
+    }
+  };
 }
 
 init();
