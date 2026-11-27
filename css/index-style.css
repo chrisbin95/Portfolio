@@ -80,7 +80,8 @@ body {
         background: linear-gradient(147deg, #020105 20%, #10062c 100%) center center no-repeat !important
     }
 
-    #cover {
+    #cover,
+    #thankyou {
         background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .7)) 0 0/cover, url('../images/header-img-mobile.webp') center center/cover no-repeat
     }
 }

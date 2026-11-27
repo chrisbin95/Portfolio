@@ -62,6 +62,9 @@ function startTypewriter({
     timerId = null;
     if (activeCursor) {
       activeCursor.classList.remove("typing");
+      if (!loop) {
+        activeCursor.style.display = "none";
+      }
     }
     if (typeof onComplete === "function") {
       onComplete();
@@ -188,8 +191,6 @@ document.addEventListener("DOMContentLoaded", function () {
     let started = false;
     let controller = null;
     let observer = null;
-    let lastScrollY = window.scrollY;
-    let lastScrollTime = performance.now();
 
     const cleanup = () => {
       if (observer) {
@@ -217,21 +218,19 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     };
 
-    const onScroll = () => {
-      const now = performance.now();
-      const currentY = window.scrollY;
-      const dy = currentY - lastScrollY;
-      const dt = Math.max(now - lastScrollTime, 1);
-      const velocity = Math.abs(dy) / dt;
-      lastScrollY = currentY;
-      lastScrollTime = now;
-
-      const rect = container.getBoundingClientRect();
-      if (!started && rect.bottom <= 0) {
-        trigger(true);
-        return;
+    const isScrolledPast = () => {
+      let docTop = 0;
+      let cur = container;
+      while (cur) {
+        docTop += cur.offsetTop;
+        cur = cur.offsetParent;
       }
-      if (started && ((dy > 0 && rect.bottom <= 0) || (velocity >= 2 && Math.abs(dy) >= 250 && rect.top < 0))) {
+      return window.scrollY > docTop + container.offsetHeight + 40;
+    };
+
+    const onScroll = () => {
+      // Only fast-complete once the viewport has genuinely scrolled past the block's layout bottom
+      if (isScrolledPast()) {
         trigger(true);
       }
     };
@@ -244,12 +243,12 @@ document.addEventListener("DOMContentLoaded", function () {
           for (const entry of entries) {
             if (entry.isIntersecting) {
               trigger(false);
-            } else if (started) {
+            } else if (started && isScrolledPast()) {
               trigger(true);
             }
           }
         },
-        { threshold: 0.15 }
+        { threshold: 0.1 }
       );
       observer.observe(container);
     } else {
@@ -264,6 +263,24 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   initSequentialSection("technical-expertise", "p, li", {
+    typingDelay: 10,
+    newTextDelay: 100,
+    initialDelay: 100,
+  });
+
+  initSequentialSection("emerging-technologies", "li", {
+    typingDelay: 10,
+    newTextDelay: 100,
+    initialDelay: 100,
+  });
+
+  initSequentialSection("banking-operations", "li", {
+    typingDelay: 10,
+    newTextDelay: 100,
+    initialDelay: 100,
+  });
+
+  initSequentialSection("languages-spoken", "p", {
     typingDelay: 10,
     newTextDelay: 100,
     initialDelay: 100,
