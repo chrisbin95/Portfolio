@@ -1,659 +1,860 @@
 <!DOCTYPE html>
 <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <!-- Mobile Theme Color -->
-      <meta name="theme-color" content="#05014a">
-      <meta http-equiv="X-UA-Compatible" content="ie=edge">
-      <meta name="author" content="Chrisbin Thomas">
-      <meta name="description" content="Portfolio of Chrisbin Thomas — Sales Officer (DSA), Software Engineer, and MSc Cybersecurity graduate. Explore banking, web, ML, and security projects.">
-      <link rel="canonical" href="https://chrisbin.vercel.app/">
-      <!-- Open Graph -->
-      <meta property="og:type" content="website">
-      <meta property="og:site_name" content="Chrisbin Thomas Portfolio">
-      <meta property="og:title" content="Chrisbin Thomas - Sales Officer (DSA), Software Engineer &amp; MSc Cybersecurity">
-      <meta property="og:description" content="Portfolio of Chrisbin Thomas — Sales Officer (DSA), Software Engineer, and MSc Cybersecurity graduate. Explore banking, web, ML, and security projects.">
-      <meta property="og:url" content="https://chrisbin.vercel.app/">
-      <meta property="og:image" content="https://chrisbin.vercel.app/portfolio-preview.png">
-      <meta property="og:image:alt" content="Preview of Chrisbin Thomas's portfolio website">
-      <!-- Twitter Card -->
-      <meta name="twitter:card" content="summary_large_image">
-      <meta name="twitter:title" content="Chrisbin Thomas - Sales Officer (DSA), Software Engineer &amp; MSc Cybersecurity">
-      <meta name="twitter:description" content="Portfolio of Chrisbin Thomas — Sales Officer (DSA), Software Engineer, and MSc Cybersecurity graduate. Explore banking, web, ML, and security projects.">
-      <meta name="twitter:image" content="https://chrisbin.vercel.app/portfolio-preview.png">
-      <meta name="twitter:image:alt" content="Preview of Chrisbin Thomas's portfolio website">
-      <!--<meta name="google-site-verification" content="google0c89cee7f8bc54a1"/>-->
-      <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" rel="stylesheet">
-      <link rel="preconnect" href="https://fonts.gstatic.com">
-      <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
-      <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-      <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-      <link rel="stylesheet" href="./css/index-style.css">
-      <link rel="stylesheet" href="./css/preloader.css">
-      <link rel="shortcut icon" type="image/x-icon" href="cticon.ico"/>
-      <title>Chrisbin Thomas - Sales Officer (DSA), Software Engineer &amp; MSc Cybersecurity</title>
-      <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-      <script>
-      $(document).ready(function() {
-      // Check if the URL has a .html extension
-      if (window.location.pathname.endsWith('.html')) {
-      // Remove the .html extension and update the URL
-      var newPath = window.location.pathname.replace('.html', '');
-      window.history.replaceState({}, document.title, newPath);
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- Mobile Theme Color -->
+   <meta name="theme-color" content="#05014a">
+   <meta http-equiv="X-UA-Compatible" content="ie=edge">
+   <meta name="author" content="Chrisbin Thomas">
+   <meta name="description"
+      content="Portfolio of Chrisbin Thomas — Software Engineer &amp; Cybersecurity Postgraduate based in the UAE. Explore web, mobile, machine learning, and security projects.">
+   <link rel="canonical" href="https://chrisbin.vercel.app/">
+   <!-- Open Graph -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Chrisbin Thomas Portfolio">
+   <meta property="og:title" content="Chrisbin Thomas — Software Engineer &amp; Cybersecurity Postgraduate (UAE)">
+   <meta property="og:description"
+      content="Portfolio of Chrisbin Thomas — Software Engineer &amp; Cybersecurity Postgraduate based in the UAE. Explore web, mobile, machine learning, and security projects.">
+   <meta property="og:url" content="https://chrisbin.vercel.app/">
+   <meta property="og:image" content="https://chrisbin.vercel.app/portfolio-preview.jpg">
+   <meta property="og:image:type" content="image/jpeg">
+   <meta property="og:image:width" content="1280">
+   <meta property="og:image:height" content="720">
+   <meta property="og:image:alt" content="Preview of Chrisbin Thomas's portfolio website">
+   <!-- Twitter Card -->
+   <meta name="twitter:card" content="summary_large_image">
+   <meta name="twitter:title" content="Chrisbin Thomas — Software Engineer &amp; Cybersecurity Postgraduate (UAE)">
+   <meta name="twitter:description"
+      content="Portfolio of Chrisbin Thomas — Software Engineer &amp; Cybersecurity Postgraduate based in the UAE. Explore web, mobile, machine learning, and security projects.">
+   <meta name="twitter:image" content="https://chrisbin.vercel.app/portfolio-preview.jpg">
+   <meta name="twitter:image:alt" content="Preview of Chrisbin Thomas's portfolio website">
+   <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://chrisbin.vercel.app/#website",
+            "url": "https://chrisbin.vercel.app/",
+            "name": "Chrisbin Thomas Portfolio"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://chrisbin.vercel.app/#person",
+            "name": "Chrisbin Thomas",
+            "url": "https://chrisbin.vercel.app/",
+            "email": "mailto:chrisbin95@gmail.com",
+            "jobTitle": "Software Engineer",
+            "description": "Software Engineer & Cybersecurity Postgraduate based in the UAE.",
+            "image": "https://chrisbin.vercel.app/images/portrait.webp",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "AE"
+            },
+            "alumniOf": [
+              { "@type": "CollegeOrUniversity", "name": "Bharathiar University" },
+              { "@type": "CollegeOrUniversity", "name": "T. John College, Bangalore" },
+              { "@type": "CollegeOrUniversity", "name": "Oxford Brookes University" }
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/chrisbin-thomas-334744195",
+              "https://github.com/chrisbin95"
+            ]
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://chrisbin.vercel.app/#profilepage",
+            "url": "https://chrisbin.vercel.app/",
+            "name": "Chrisbin Thomas — Software Engineer & Cybersecurity Postgraduate (UAE)",
+            "isPartOf": { "@id": "https://chrisbin.vercel.app/#website" },
+            "mainEntity": { "@id": "https://chrisbin.vercel.app/#person" }
+          }
+        ]
       }
+      </script>
+   <!--<meta name="google-site-verification" content="google0c89cee7f8bc54a1"/>-->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@700&family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+   <link rel="stylesheet" href="./css/index-style.css">
+   <link rel="stylesheet" href="./css/preloader.css">
+   <link rel="shortcut icon" type="image/x-icon" href="cticon.ico" />
+   <title>Chrisbin Thomas — Software Engineer &amp; Cybersecurity Postgraduate (UAE)</title>
+   <script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+   <script>
+      if (window.location.pathname.endsWith('.html')) {
+         var newPath = window.location.pathname.replace('.html', '');
+         window.history.replaceState({}, document.title, newPath);
+      }
+   </script>
+</head>
+
+<body data-spy="scroll" data-target="#navbar-main" data-offset="50">
+   <script>
+      document.addEventListener("DOMContentLoaded", function () {
+         if (window.AOS) {
+            AOS.init();
+         }
       });
-      </script>
-   </head>
-   <body data-spy="scroll" data-target="#navbar-main" data-offset="50">
-      <script>
-         AOS.init();
-      </script>
-      <div class="loader-wrapper" id="loader-wrapper">
+   </script>
+   <div class="loader-wrapper" id="loader-wrapper">
       <div class="water"></div>
-      <h3 class="preloader-text text-center">Loading</h3>
-      </div>
-      <div id="top"></div>
-      <nav class="navbar navbar-expand-lg navbar-dark bg-light" id="navbar-main">
-         <div class="container-fluid">
-            
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <p class="preloader-text text-center h3">Loading</p>
+   </div>
+   <div id="top"></div>
+   <nav class="navbar navbar-expand-lg navbar-dark bg-light" id="navbar-main">
+      <div class="container-fluid">
+
+         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
-            </button>
-            <img src="./images/logo.png" width="40" height="40" class="ml-2 d-inline-block align-middle bounce-logo" alt="Chrisbin Thomas Logo">
-            <a class="navbar-text" href="#top" onclick="matrixBg()">
-               <p class="d-inline align-middle logo-text effect-underline">Chrisbin Thomas</p>
-            </a>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
-               <ul class="navbar-nav nav-pills">
-                  <li class="nav-item">
-                     <a class="nav-link"  href="#top">Home</a>
-                  </li>
-                  <li class="nav-item">
-                     <a class="nav-link" href="#about-anchor">About</a>
-                  </li>
-                  <li class="nav-item">
-                     <a class="nav-link" href="#projects-anchor">Projects</a>
-                  </li>
-                  <li class="nav-item">
-                     <a class="nav-link" href="#timeline-anchor">Experiences</a>
-                  </li>
-                  <li class="nav-item">
-                     <a class="nav-link" href="#contact-anchor">Contact</a>
-                  </li>
+         </button>
+         <img src="./images/logo.webp" width="40" height="40" class="ml-2 d-inline-block align-middle bounce-logo"
+            alt="Chrisbin Thomas Logo">
+         <a class="navbar-text" href="#top" onclick="matrixBg()">
+            <p class="d-inline align-middle logo-text effect-underline">Chrisbin Thomas</p>
+         </a>
+         <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+            <ul class="navbar-nav nav-pills">
+               <li class="nav-item">
+                  <a class="nav-link" href="#top">Home</a>
+               </li>
+               <li class="nav-item">
+                  <a class="nav-link" href="#about-anchor">About</a>
+               </li>
+               <li class="nav-item">
+                  <a class="nav-link" href="#projects-anchor">Projects</a>
+               </li>
+               <li class="nav-item">
+                  <a class="nav-link" href="#timeline-anchor">Experiences</a>
+               </li>
+               <li class="nav-item">
+                  <a class="nav-link" href="#contact-anchor">Contact</a>
+               </li>
 
-               </ul>
-            </div>
+            </ul>
          </div>
-      </nav>
-      <canvas width="500" height="700" id="canv"></canvas>
-      <!-- cover page -->
-      <section id="cover">
-         <div id="cover-caption" class="text-center">
-            <div class="container text-center">
-               <div class="col">
-                  <!-- <button style="width: 10%;" onclick="fadeout()">Try Me!</button> -->
-                  <h1 class="display-3">Hello, Welcome to my portfolio</h1>
-		  <br>
-		        <div class="container-cursor">
-    				<p>
-					<span class="material-symbols-outlined">chevron_right</span>&nbsp;Coding is <span class="typed-text"></span><span class="cursor">&nbsp;</span>
-				</p>
-  			</div>
-                  <br>
-                  <a href="#about-anchor" role="button" class=" btn learn-more" onclick="matrixBg()">About Me&nbsp;<i class="fas fa-solid fa-angle-right" style="font-size:13px;"></i></a>
+      </div>
+   </nav>
+   <canvas width="500" height="700" id="canv"></canvas>
+   <!-- cover page -->
+   <section id="cover">
+      <div id="cover-caption" class="text-center">
+         <div class="container text-center">
+            <div class="col">
+               <!-- <button style="width: 10%;" onclick="fadeout()">Try Me!</button> -->
+               <h1 class="display-3">Hello there 👋</h1>
+               <!--<p class="lead small about-describe mb-0">I am Chrisbin Thomas, a Software Engineer &amp; Cybersecurity
+                  Postgraduate</p>
+               <br>-->
+               <div class="container-cursor">
+                  <p>
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor" aria-hidden="true">
+                        <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                     </svg>&nbsp;<span class="typed-text"></span><span class="cursor">&nbsp;</span>
+                  </p>
                </div>
+               <br>
+               <a href="#about-anchor" role="button" class=" btn learn-more" onclick="matrixBg()">About Me&nbsp;<i
+                     class="fas fa-solid fa-angle-right" style="font-size:13px;"></i></a>
             </div>
          </div>
-      </section>
-      <div class="spacer" id="about-anchor"></div>
-      <section id="about">
-         <div class="container">
-            <h2 class="display-4 description text-center">About Me</h2>
-            <p class="lead text-center about-describe">Sales Officer (DSA) | Software Engineer | MSc Cybersecurity</p>
-            <div class="row">
-               <div class="col-sm-8" data-aos="zoom-in-down">
-<h2><span class="emoji">&#9656;</span> Professional Overview</h2>
-<p>
-Results-oriented professional with hands-on experience in banking sales, client acquisition, software engineering, and cybersecurity.
-</p>
-<p>
-Good day! I'm Chrisbin Thomas, a dedicated and innovative Postgraduate holding a strong passion for technology and its application. Currently residing in India, I bring a proactive, growth-oriented mindset to all projects. My interests span the full spectrum of software development, data intelligence, and robust systems security.
-</p>
-<p>
-I enjoy continuous learning, often spending time honing my coding skills, exploring advanced technical literature, and keeping pace with industry trends. Beyond my core technical focus, I enjoy listening to music, competitive mobile gaming, and audio mixing, which provides a creative balance to analytical work.
-</p>
-<hr>
-
-<h2><span class="emoji">&#9656;</span> Technical Expertise</h2>
-<p>
-    My technical foundation is built on a diverse range of languages, frameworks, and tools, allowing me to contribute across the stack and lifecycle of a project.
-</p>
-
-<h3>Core Development &amp; Languages</h3>
-<ul>
-    <li>Programming Languages: Python (for scripting, backend, and data science), C/C++ (for performance-critical and systems-level development), Next.js, React, Angular, Ionic, PHP etc.</li>
-    <li>Front-End Stack: Proficient in web development using HTML5, CSS3, JS, jQuery, Bootstrap, UI/UX implementation from Figma, performance &amp; usability testing, and modern framework development using React, Angular, Laravel, cgi.</li>
-    <li>Backend &amp; Databases: Experienced with MySQL for relational database management, Firebase, ASP.NET and actively learning Java Spring Boot to build scalable enterprise applications.</li>
-</ul>
-
-<h3>Emerging Technologies &amp; Specializations</h3>
-<ul>
-    <li>Cybersecurity Practices: Knowledgeable in implementing secure coding principles, OS security, understanding common vulnerabilities, technical support, and applying fundamental cybersecurity best practices aling with AI integration to development and deployment workflows.</li>
-    <li>Mobile Development: Actively working on Android programming (Java/Kotlin), focusing on creating intuitive and high-performance mobile applications.</li>
-    <li>Data Science &amp; AI: Exploring and applying foundational principles of Artificial Intelligence and Data Science for pattern recognition and intelligent application design.</li>
-    <li>Version Control &amp; CMS: Skilled in using Git for collaborative development and experienced with WordPress for content management systems.</li>
-</ul>
-
-<h3>Banking, Sales &amp; Operations</h3>
-<ul>
-    <li>Banking &amp; Sales: Direct Sales (DSA), Customer Acquisition, Bank Account Onboarding, Loan &amp; Credit Assistance, Client Issue Resolution, CRM &amp; KYC Support.</li>
-    <li>Operations &amp; Digital: Team Supervision, E-Commerce Warehouse Management, SEO, Digital Marketing, Problem Solving, Research-Oriented Analysis.</li>
-</ul>
-
-<h3>Languages</h3>
-<p>English, Malayalam, Tamil, Hindi</p>
-
-<p>I am committed to transforming complex challenges into effective, professional, and secure technological solutions. Please feel free to browse the rest of my site!</p>
-
-</div>
-               <div class="col-sm-4 text-center">
-                  <img src="./images/WhatsApp Image.jpeg" class="img-fluid about-pfp" alt="Portrait photo of Chrisbin Thomas" data-aos="flip-right">
+      </div>
+   </section>
+   <div class="spacer" id="about-anchor"></div>
+   <section id="about">
+      <div class="container">
+         <h2 class="display-4 description text-center">About Me</h2>
+         <p class="lead text-center about-describe">Software Engineer | MSc Cybersecurity | Sales Officer (DSA)</p>
+         <div class="row">
+            <div class="col-sm-8" data-aos="zoom-in-down">
+               <h3 class="h2"><span class="emoji">&#9656;</span> Professional Overview</h3>
+               <div class="overview-typed" id="professional-overview">
+                  <!-- <p>
+                     Results-oriented professional with hands-on experience in banking sales, client acquisition,
+                     software
+                     engineering, and cybersecurity.
+                  </p> -->
+                  <p>
+                     Good day! I am a dedicated and innovative Postgraduate holding a strong passion for
+                     technology and its application. Currently residing in India, I bring a proactive, growth-oriented
+                     mindset to all projects. My interests span the full spectrum of software development, data
+                     intelligence, and robust systems security.
+                  </p>
+                  <p>
+                     I enjoy continuous learning, often spending time honing my coding skills, exploring advanced
+                     technical
+                     literature, and keeping pace with industry trends. Beyond my core technical focus, I enjoy
+                     listening
+                     to music, competitive mobile gaming, and audio mixing, which provides a creative balance to
+                     analytical
+                     work.
+                  </p>
                </div>
+               <hr>
+
+               <h3 class="h2"><span class="emoji">&#9656;</span> Technical Expertise</h3>
+               <div class="overview-typed" id="technical-expertise">
+                  <p>
+                     My technical foundation is built on a diverse range of languages, frameworks, and tools, allowing
+                     me
+                     to contribute across the stack and lifecycle of a project.
+                  </p>
+
+                  <h4 class="h3">Core Development &amp; Languages</h4>
+                  <ul>
+                     <li>Programming Languages: Python (for scripting, backend, and data science), C/C++ (for
+                        performance-critical and systems-level development), Next.js, React, Angular, Ionic, PHP etc.
+                     </li>
+                     <li>Front-End Stack: Proficient in web development using HTML5, CSS3, JS, jQuery, Bootstrap, UI/UX
+                        implementation from Figma, performance &amp; usability testing, and modern framework development
+                        using React, Angular, Laravel, cgi.</li>
+                     <li>Backend &amp; Databases: Experienced with MySQL for relational database management, Firebase,
+                        ASP.NET and actively learning Java Spring Boot to build scalable enterprise applications.</li>
+                  </ul>
+
+                  <h4 class="h3">Emerging Technologies &amp; Specializations</h4>
+                  <ul>
+                     <li>Cybersecurity Practices: Knowledgeable in implementing secure coding principles, OS security,
+                        understanding common vulnerabilities, technical support, and applying fundamental cybersecurity
+                        best practices aling with AI integration to development and deployment workflows.</li>
+                     <li>Mobile Development: Actively working on Android programming (Java/Kotlin), focusing on creating
+                        intuitive and high-performance mobile applications.</li>
+                     <li>Data Science &amp; AI: Exploring and applying foundational principles of Artificial
+                        Intelligence
+                        and Data Science for pattern recognition and intelligent application design.</li>
+                     <li>Version Control &amp; CMS: Skilled in using Git for collaborative development and experienced
+                        with
+                        WordPress for content management systems.</li>
+                  </ul>
+
+                  <h4 class="h3">Banking, Sales &amp; Operations Supervision</h4>
+                  <ul>
+                     <li>Banking &amp; Sales: Direct Sales (DSA), Customer Acquisition, Bank Account Onboarding, Loan
+                        &amp;
+                        Credit Assistance, Client Issue Resolution, CRM &amp; KYC Support.</li>
+                     <li>Operations &amp; Digital: Team Supervision, Warehouse Management, E-Commerce, SEO, Digital
+                        Marketing, Problem Solving, Research-Oriented Analysis.</li>
+                  </ul>
+
+                  <h4 class="h3">Languages</h4>
+                  <p>English, Malayalam, Tamil, Hindi</p>
+
+                  <p>I am committed to transforming complex challenges into effective, professional, and secure
+                     technological solutions. Please feel free to browse the rest of my site!</p>
+               </div>
+
+            </div>
+            <div class="col-sm-4 text-center">
+               <img src="./images/portrait.webp" width="238" height="300" loading="lazy" decoding="async"
+                  class="img-fluid about-pfp" alt="Portrait photo of Chrisbin Thomas" data-aos="flip-right">
             </div>
          </div>
-      </section>
-       <!-- projects -->
-      <div class="spacer" id="projects-anchor"></div>
-      <section id="projects">
-         <div class="container">
-            <h2 class="display-4 text-center description">Projects</h2>
-            <p class="lead text-center about-describe">Projects I've done! &#8987;</p>
-            <div class="col-md-12">
-               <div class="card-columns">
-		       
-                  <div class="card text-white bg-dark" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
-                     <div class="image text-center">
-                        <img src="./images/Figure 2021-04-19 152353.png" class="card-img-top" alt="Data Science and Machine Learning project visualization">
-                     </div>
-                     <div class="card-body">
-                        <h5 class="card-title">Data Science and Machine Learning using Python &amp; R language</h5>
-                        <p class="card-text">Quarter month course from IIHT on <b>Python &amp; R</b> using <b></b> Pandas, SciKit, Kinder, Models with Machine learning &amp; AI Concepts, with the help of trainer and friends.</p>
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>Autumn 2019 &amp; Spring 2021</em></small>
-                     </div>
-                  </div>
-		       
-                  <div class="card text-white bg-dark" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
-                     <div class="image text-center">
-                        <img src="./images/website.png" class="card-img-top" alt="Web development technologies showcase">
-                     </div>
-                     <div class="card-body">
-                        <h5 class="card-title">Web Development</h5>
-                        <p class="card-text">With the help of multiple technologies, including <b>C++</b>, <b>python</b>, <b>React</b>, <b>Tailwind</b>, <b>HTML5 (Hypertext Markup Language)</b>, <b>CSS3 (Cascading Style Sheets)</b>, <b>Bootstrap</b>, <b>JS (JavaScript)</b>, and <b>JQuery</b>, I am able to construct both basic static pages and complex web applications.</p>
-                        <!--<p class="card-text">With <b>FL Studio &amp; Audacity,</b> I like to create music mashups and remixes on streaming platforms.</p>-->
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>Summer 2020 &amp; Spring 2022</em></small>
-                     </div>
-                  </div>
+      </div>
+   </section>
+   <!-- projects -->
+   <div class="spacer" id="projects-anchor"></div>
+   <section id="projects">
+      <div class="container">
+         <h2 class="display-4 text-center description">Projects</h2>
+         <p class="lead text-center about-describe">Projects I've worked &#8987;</p>
+         <div class="col-md-12">
+            <div class="card-columns">
 
-                  <div class="card text-white bg-dark" data-aos="zoom-out-down" data-aos-easing="ease-in-sine">
-                     <div class="image text-center">
-                        <img src="./images/android.png" class="card-img-top img-fluid" alt="Android Studio mobile development">
-                     </div>
-                     <div class="card-body">
-                        <h5 class="card-title">Programming</h5>
-                        <p class="card-text">I am skilled in object-oriented programming and web development technologies. Additionally, I've developed experience in network configuration analysis and security design.<br/> I'm studying Kotlin and JetBrains' IntelliJ IDEA for structured &amp; agile <b>Android Development Practices</b> with Android Studio for Mobile Views.<span class="project-title"> &copy; Android Studio</span></p>
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>Rainy 2021</em></small>
-                     </div>
+               <div class="card text-white bg-dark" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/Figure 2021-04-19 152353.png" width="864" height="712" loading="lazy"
+                        decoding="async" class="card-img-top"
+                        alt="Data Science and Machine Learning project visualization">
                   </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">Data Science and Machine Learning using Python &amp; R language</h3>
+                     <p class="card-text">Quarter month course from IIHT on <b>Python &amp; R</b> using <b></b> Pandas,
+                        SciKit, Kinder, Models with Machine learning &amp; AI Concepts, with the help of trainer and
+                        friends.</p>
+                  </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>Autumn 2019 &amp; Spring 2021</em></small>
+                  </div>
+               </div>
 
-                  <div class="card text-white bg-dark" data-aos="zoom-out-down" data-aos-easing="ease-in-sine">
-                     <div class="image text-center">
-                        <img src="./images/pvsz1.jpg" class="card-img-top img-fluid" alt="Software projects showcase">
-                     </div>
-                     <div class="card-body">
-                        <h5 class="card-title">Projects</h5>
-			<p class="card-text">Projects I've worked on or been a part of over the years.<br/> Links to the deployment sites are provided.</p>
-                        <div class="marquee-wrapper"><span class="marquee-content"><i class="fas fa-angle-double-left me-3"></i> Click to View <i class="fas fa-angle-double-right me-3"></i></span></div>
-                        <ul style="list-style-type: none;">
-                           <li>
-                              <a href="https://github.com/chrisbin95"><i class="fas fa-external-link-alt me-3"></i> &nbsp;Github</a><br/>
-                           </li>
-				
-                           <!--<li>
+               <div class="card text-white bg-dark" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/website.webp" width="650" height="440" loading="lazy" decoding="async"
+                        class="card-img-top" alt="Web development technologies showcase">
+                  </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">Web Development</h3>
+                     <p class="card-text">With the help of multiple technologies, including <b>C++</b>, <b>python</b>,
+                        <b>React</b>, <b>Tailwind</b>, <b>HTML5 (Hypertext Markup Language)</b>, <b>CSS3 (Cascading
+                           Style Sheets)</b>, <b>Bootstrap</b>, <b>JS (JavaScript)</b>, and <b>JQuery</b>, I am able to
+                        construct both basic static pages and complex web applications.
+                     </p>
+                     <!--<p class="card-text">With <b>FL Studio &amp; Audacity,</b> I like to create music mashups and remixes on streaming platforms.</p>-->
+                  </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>Summer 2020 &amp; Spring 2022</em></small>
+                  </div>
+               </div>
+
+               <div class="card text-white bg-dark" data-aos="zoom-out-down" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/android.webp" width="650" height="508" loading="lazy" decoding="async"
+                        class="card-img-top img-fluid" alt="Android Studio mobile development">
+                  </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">Programming</h3>
+                     <p class="card-text">I am skilled in object-oriented programming and web development technologies.
+                        Additionally, I've developed experience in network configuration analysis and security
+                        design.<br /> I'm studying Kotlin and JetBrains' IntelliJ IDEA for structured &amp; agile
+                        <b>Android Development Practices</b> with Android Studio for Mobile Views.<span
+                           class="project-title"> &copy; Android Studio</span>
+                     </p>
+                  </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>Rainy 2021</em></small>
+                  </div>
+               </div>
+
+               <div class="card text-white bg-dark" data-aos="zoom-out-down" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/pvsz1.webp" width="650" height="536" loading="lazy" decoding="async"
+                        class="card-img-top img-fluid" alt="Software projects showcase">
+                  </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">Projects</h3>
+                     <p class="card-text">Projects I've worked on or been a part of over the years.<br /> Links to the
+                        deployment sites are provided.</p>
+                     <div class="marquee-wrapper"><span class="marquee-content"><i
+                              class="fas fa-angle-double-left me-3"></i> Click to View <i
+                              class="fas fa-angle-double-right me-3"></i></span></div>
+                     <ul style="list-style-type: none;">
+                        <li>
+                           <a href="https://github.com/chrisbin95"><i class="fas fa-external-link-alt me-3"></i>
+                              &nbsp;Github</a><br />
+                        </li>
+
+                        <!--<li>
                               <a href="https://chrisbin95.github.io/KNS-React-App/"><i class="fas fa-external-link-alt me-3"></i> &nbsp;KNS Constracts</a>
                            </li>
 				
                            <li>
                               <a href="https://chrisbin95.github.io/netflix-clone-app/"><i class="fas fa-external-link-alt me-3"></i> &nbsp;Netflix Clone App</a>
                            </li>-->
-				<li>
-                              <a href="https://margregorioschurch.github.io/mgm/"><i class="fas fa-external-link-alt me-3"></i> &nbsp;Church Website</a>
-                           </li>
-				
-			                  <li>
-                              <a href="https://www.ksgi.edu.in" target="_blank" rel="noopener"><i class="fas fa-external-link-alt me-3"></i> &nbsp;Static & Dynamic Web Development for institutions</a>&nbsp;<i class="fas fa-code-branch me-3"></i>&nbsp;<a href="https://rapsoltechnologies.com/" target="_blank" rel="noopener">Rapsol Technologies</a>
-                           </li>
-			
-                        </ul>
-			<p class="card-text">These are merely an abstract representation of my interest in software development and do not reflect my entire potential or limitations.</p>
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>Year 2021 - 2022</em></small>
-                     </div>
-                  </div>
-                  <div class="card text-white bg-dark" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
-                     <div class="image text-center">
-                        <img src="./images/rstudio.png" class="card-img-top img-fluid" alt="R language and RStudio data analysis">
-                     </div>
-                     <div class="card-body">
-                        <h5 class="card-title">R Language</h5>
-                        <p class="card-text"><b>RStudio &amp; Python</b>: To Explore the basics of these two open-source programming languages, the key differences that set them apart and how to choose the right one for a situation.</p>
-                        <p><span class="project-title">Machine Learning (DL)</span>: <b>TensorFlow</b> is an open-source library for <code>Machine Learning</code> which can be used across a range of tasks like training &amp; inference of deep neural networks etc. in which getting to know them is an essential skill you should build early on.</p>                    
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>Autumn 2021</em></small>
-                     </div>
-                  </div>
-                  <div class="card text-white bg-dark" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
-                     <div class="image text-center">
-                        <img src="./images/workshop.jpeg" class="card-img-top" alt="Technical certifications and workshops">
-                     </div>
-                     <div class="card-body">
-                        <h5 class="card-title">Certifications</h5>
-                        <ul>
-                           <li><span class="project-title">Cloud Computing</span> on 2018, by Team from <b>IIHT, Bangalore.</b></li>
-				
-                           <li><span class="project-title">Big Data</span> on 2018, <b>T. John College</b>, Bangalore.</li>
-				
-                           <li><span class="project-title">Skill Development</span> on 2018, <b>T. John College</b>, Bangalore on Hard skills and Soft skills.</li>
-				
-                           <li><span class="project-title">Data science using Python and R</span> from 2020-21, by <b>IIHT, Bangalore.</b></li>
+                        <li>
+                           <a href="https://margregorioschurch.github.io/mgm/"><i
+                                 class="fas fa-external-link-alt me-3"></i> &nbsp;Church Website</a>
+                        </li>
 
-                           <li><span class="project-title">Rapid Superstar Award Runner-Up</span> — <b>Rapid Clean, UK.</b></li>
+                        <li>
+                           <a href="https://www.ksgi.edu.in" target="_blank" rel="noopener"><i
+                                 class="fas fa-external-link-alt me-3"></i> &nbsp;Static & Dynamic Web Development for
+                              institutions</a>&nbsp;<i class="fas fa-code-branch me-3"></i>&nbsp;<a
+                              href="https://rapsoltechnologies.com/" target="_blank" rel="noopener">Rapsol
+                              Technologies</a>
+                        </li>
 
-                           <li><span class="project-title">NCSC-Certified Cybersecurity PG Certificate / Diploma</span> — <b>Oxford Brookes University.</b></li>
-				
-			   <li><span class="project-title"><b>Work Experience</b>: <a href="https://rapsoltechnologies.com/" target="_blank" rel="noopener">Rapsol Technologies Pvt. Lmt</a>, Bangalore</span> from June 2021 to 2022 as the software engineer position.</li>
-                        </ul>
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>Year 2018-2022</em></small>
-                     </div>
+                     </ul>
+                     <p class="card-text">These are merely an abstract representation of my interest in software
+                        development and do not reflect my entire potential or limitations.</p>
                   </div>
-                  <div class="card text-white bg-dark" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
-                     <div class="card-body">
-                        <h5 class="card-title">E-Commerce Based Website with ML Integration</h5>
-                        <p class="card-text">Developed an e-commerce site using web technologies along with machine learning capabilities based on user interaction and prediction.</p>
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>Web &amp; Machine Learning</em></small>
-                     </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>Year 2021 - 2022</em></small>
                   </div>
-                  <div class="card text-white bg-dark" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
-                     <div class="card-body">
-                        <h5 class="card-title">Return-Oriented Approach Based Exploit Tool</h5>
-                        <p class="card-text">Created an exploit tool using C/C++ to perform vulnerability exploit operations of binary executables in an operating system.</p>
-                     </div>
-                     <div class="card-footer">
-                        <small class="text-muted"><em>C/C++ &amp; Cybersecurity</em></small>
-                     </div>
-                  </div>
-                <!-- new project insert point -->
                </div>
+               <div class="card text-white bg-dark" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/rstudio.webp" width="650" height="332" loading="lazy" decoding="async"
+                        class="card-img-top img-fluid" alt="R language and RStudio data analysis">
+                  </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">R Language</h3>
+                     <p class="card-text"><b>RStudio &amp; Python</b>: To Explore the basics of these two open-source
+                        programming languages, the key differences that set them apart and how to choose the right one
+                        for a situation.</p>
+                     <p><span class="project-title">Machine Learning (DL)</span>: <b>TensorFlow</b> is an open-source
+                        library for <code>Machine Learning</code> which can be used across a range of tasks like
+                        training &amp; inference of deep neural networks etc. in which getting to know them is an
+                        essential skill you should build early on.</p>
+                  </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>Autumn 2021</em></small>
+                  </div>
+               </div>
+               <div class="card text-white bg-dark" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/workshop.jpeg" width="640" height="480" loading="lazy" decoding="async"
+                        class="card-img-top" alt="Technical certifications and workshops">
+                  </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">Certifications</h3>
+                     <ul>
+                        <li><span class="project-title">Cloud Computing</span> on 2018, by Team from <b>IIHT,
+                              Bangalore.</b></li>
+
+                        <li><span class="project-title">Big Data</span> on 2018, <b>T. John College</b>, Bangalore.</li>
+
+                        <li><span class="project-title">Skill Development</span> on 2018, <b>T. John College</b>,
+                           Bangalore on Hard skills and Soft skills.</li>
+
+                        <li><span class="project-title">Data science using Python and R</span> from 2020-21, by <b>IIHT,
+                              Bangalore.</b></li>
+
+                        <li><span class="project-title">Rapid Superstar Award Runner-Up</span> — <b>Rapid Clean, UK.</b>
+                        </li>
+
+                        <li><span class="project-title">NCSC-Certified Cybersecurity PG Certificate / Diploma</span> —
+                           <b>Oxford Brookes University.</b>
+                        </li>
+
+                        <li><span class="project-title"><b>Work Experience</b>: <a
+                                 href="https://rapsoltechnologies.com/" target="_blank" rel="noopener">Rapsol
+                                 Technologies Pvt. Lmt</a>, Bangalore</span> from June 2021 to 2022 as the software
+                           engineer position.</li>
+                     </ul>
+                  </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>Year 2018-2022</em></small>
+                  </div>
+               </div>
+               <div class="card text-white bg-dark" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/zeecart.webp" width="1348" height="597" loading="lazy" decoding="async"
+                        class="card-img-top" alt="ZeeCart e-commerce website with machine learning integration">
+                  </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">E-Commerce Based Website with ML Integration</h3>
+                     <p class="card-text">Developed an e-commerce site using web technologies along with machine
+                        learning capabilities based on user interaction and prediction.</p>
+                  </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>Web &amp; Machine Learning</em></small>
+                  </div>
+               </div>
+               <div class="card text-white bg-dark" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
+                  <div class="image text-center">
+                     <img src="./images/ropweaver.webp" width="1363" height="600" loading="lazy" decoding="async"
+                        class="card-img-top" alt="ROPWeaver return-oriented programming exploit tool interface">
+                  </div>
+                  <div class="card-body">
+                     <h3 class="h5 card-title">Return-Oriented Approach Based Exploit Tool</h3>
+                     <p class="card-text">Created an exploit tool using C/C++ to perform vulnerability exploit
+                        operations of binary executables in an operating system.</p>
+                  </div>
+                  <div class="card-footer">
+                     <small class="text-muted"><em>C/C++ &amp; Cybersecurity</em></small>
+                  </div>
+               </div>
+               <!-- new project insert point -->
             </div>
          </div>
-      </section>
-      <!-- educational qualifications -->
-      <div class="spacer" id="timeline-anchor"></div>
-      <section id="education">
-        <h2 class="display-4 text-center description">My Experiences</h2>
-        <p class="lead text-center about-describe">Education Qualification &#127942;</p>
+      </div>
+   </section>
+   <!-- educational qualifications -->
+   <div class="spacer" id="timeline-anchor"></div>
+   <section id="education">
+      <h2 class="display-4 text-center description">My Experiences</h2>
+      <p class="lead text-center about-describe">Education Qualification &#127942;</p>
 
       <div class="container mobile-limit">
-      <div class="timeline__event">
-        <!-- start of code for Experiences-->
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-left" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <i class="fas fa-graduation-cap fa-2x"></i>
-            </div>
-            <div class="timeline__event__date">
-               Jun 2014 – Apr 2017
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  BCA — Bharathiar University, Coimbatore
+         <div class="timeline__event">
+            <!-- start of code for Experiences-->
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-left"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <i class="fas fa-graduation-cap fa-2x"></i>
                </div>
-               <div class="timeline__event__description">
-                  <p>Earned an undergraduate degree building core foundations in programming, databases, and computer science.</p>
+               <div class="timeline__event__date">
+                  Jun 2014 – Apr 2017
                </div>
-            </div>
-         </div>
-         <div class="timeline__event animated fadeInUp delay-3s timeline__event--type1" data-aos="zoom-out-down" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon ">
-               <!-- <i class="fas fa-school fa-2x"></i> -->
-               <img src="./timeline-logos/tjohn.png" alt="T. John College logo" class="timeline-image">
-            </div>
-            <div class="timeline__event__date">
-               October 2017
-            </div>
-            <div class="timeline__event__content ">
-               <div class="timeline__event__title">
-                T.John College, Bangalore
-               </div>
-               <div class="timeline__event__description">
-                  <p>Completed my PG Programme on Computer Applications (MCA), <em>2017 - 2019</em>. T.John College is affiliated to Bangalore University and helped me Score an excellent knowledge on Application Softwares <em>(with few backlogs</em> &#8986)</p>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     BCA — Bharathiar University, Coimbatore
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Earned an undergraduate degree building core foundations in programming, databases, and computer
+                        science.</p>
+                  </div>
                </div>
             </div>
-         </div>
-         <!-- code-1 of Experiences -->
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <!-- <i class="fas fa-briefcase fa-2x"></i> -->
-               <img src="./timeline-logos/iiht.jpeg" alt="IIHT Bangalore logo" class="timeline-image">
-            </div>
-            <div class="timeline__event__date">
-               January 2021
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  IIHT, Bangalore - Data Science 
+            <div class="timeline__event animated fadeInUp delay-3s timeline__event--type1" data-aos="zoom-out-down"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon ">
+                  <!-- <i class="fas fa-school fa-2x"></i> -->
+                  <img src="./timeline-logos/tjohn.webp" width="140" height="51" loading="lazy" decoding="async"
+                     alt="T. John College logo" class="timeline-image">
                </div>
-               <div class="timeline__event__description">
-                  <p>Completed a 4 month course on Data Science, Machine Learning and AI. Course was refreshing and helpful; Thanks to <em>Trainer &amp; friends</em>.</p>
+               <div class="timeline__event__date">
+                  August 2017 - January 2020
                </div>
-            </div>
-         </div>
-         <!-- code-2 of Experiences -->
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type3" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <!-- <i class="fas fa-briefcase fa-2x"></i> -->
-               <img src="./timeline-logos/rapsol.png" alt="Rapsol Technologies logo" class="timeline-image">
-            </div>
-            <div class="timeline__event__date">
-               June 2021
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  Rapsol Technologies &reg;
-               </div>
-               <div class="timeline__event__description">
-                  <p>Work Experience: Worked with Rapsol Technologies Pvt Lmt, as Software Engineer in Bangalore, India; From June 2021-22 </p>
+               <div class="timeline__event__content ">
+                  <div class="timeline__event__title">
+                     T.John College, Bangalore
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Completed my PG Programme on Computer Applications (MCA), <em>2017 - 2019</em>. T.John College
+                        is affiliated to Bangalore University and helped me Score an excellent knowledge on Application
+                        Softwares <em>(with few backlogs</em> &#8986)</p>
+                  </div>
                </div>
             </div>
-         </div>
-	      <!-- code-3 of Experiences -->
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type1" data-aos="zoom-out-left" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <!-- <i class="fas fa-briefcase fa-2x"></i> -->
-               <img src="./timeline-logos/oxford.png" alt="Oxford MSc Cybersecurity logo" class="timeline-image">
-            </div>
-            <div class="timeline__event__date">
-               Sep 2023 – Jul 2026
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  MSc Cybersecurity for Computer Science (PG Dip / PG Cert), Oxford Brookes University, UK
+            <!-- code-1 of Experiences -->
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-right"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <!-- <i class="fas fa-briefcase fa-2x"></i> -->
+                  <img src="./timeline-logos/iiht.webp" width="168" height="63" loading="lazy" decoding="async"
+                     alt="IIHT Bangalore logo" class="timeline-image">
                </div>
-               <div class="timeline__event__description">
-                  <p>Completed National Cyber Security Centre (NCSC)-certified postgraduate study gaining technical and practical cybersecurity capabilities.</p>
+               <div class="timeline__event__date">
+                  January 2021 - March 2021
                </div>
-            </div>
-         </div>
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-right" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <i class="fas fa-briefcase fa-2x"></i>
-            </div>
-            <div class="timeline__event__date">
-               Jan 2024 – Feb 2025
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  Cleaning Operative &amp; Team Supervisor — Rapid Clean, UK
-               </div>
-               <div class="timeline__event__description">
-                  <p>Served as team manager and supervisor, delegating daily tasks and maintaining strict compliance with institutional quality standards.</p>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     IIHT, Bangalore - Data Science
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Completed a 4 month course on Data Science, Machine Learning and AI. Course was refreshing and
+                        helpful; Thanks to <em>Trainer &amp; friends</em>.</p>
+                  </div>
                </div>
             </div>
-         </div>
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type3" data-aos="zoom-out-up" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <i class="fas fa-shield-alt fa-2x"></i>
-            </div>
-            <div class="timeline__event__date">
-               Mar 2025 – Aug 2025
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  Key Role-Based Security &amp; Maintenance Support — Alliance Company, UK
+            <!-- code-2 of Experiences -->
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type3" data-aos="zoom-out-up"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <!-- <i class="fas fa-briefcase fa-2x"></i> -->
+                  <img src="./timeline-logos/rapsol.webp" width="168" height="63" loading="lazy" decoding="async"
+                     alt="Rapsol Technologies logo" class="timeline-image">
                </div>
-               <div class="timeline__event__description">
-                  <p>Executed daily operational security and maintenance workflows, prioritizing critical tasks across facility work-fronts.</p>
+               <div class="timeline__event__date">
+                  June 2022 - June 2023
                </div>
-            </div>
-         </div>
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type1" data-aos="zoom-out-left" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <i class="fas fa-code fa-2x"></i>
-            </div>
-            <div class="timeline__event__date">
-               Dec 2025 – Jun 2026
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  Angular / Ionic Software Engineer (Intern) — Homes247, Bangalore
-               </div>
-               <div class="timeline__event__description">
-                  <p>Developed responsive web and mobile applications aligned strictly with Figma UI/UX designs and compiled performance metrics, usability reports, and QA test results.</p>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     Rapsol Technologies &reg;
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Work Experience: Worked with Rapsol Technologies Pvt Lmt, as Software Engineer in Bangalore,
+                        India; From June 2021-22 </p>
+                  </div>
                </div>
             </div>
-         </div>
-         <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-down" data-aos-easing="ease-in-sine">
-            <div class="timeline__event__icon">
-               <i class="fas fa-briefcase fa-2x"></i>
-            </div>
-            <div class="timeline__event__date">
-               Sep 2026 – Nov 2026
-            </div>
-            <div class="timeline__event__content">
-               <div class="timeline__event__title">
-                  Sales Officer (Direct Sales Agent) — Wio DSW
+            <!-- code-3 of Experiences -->
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type1" data-aos="zoom-out-left"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <!-- <i class="fas fa-briefcase fa-2x"></i> -->
+                  <img src="./timeline-logos/oxford.png" alt="Oxford MSc Cybersecurity logo" class="timeline-image">
                </div>
-               <div class="timeline__event__description">
-                  <p>Acquired retail and business customers, onboarded clients for bank accounts and digital banking products, assisted with loan applications and credit inquiries, and resolved account issues, service requests, and compliance documentation (2.5 months probation).</p>
+               <div class="timeline__event__date">
+                  Sep 2023 – Jul 2026
+               </div>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     MSc Cybersecurity for Computer Science (PG Dip / PG Cert), Oxford Brookes University, UK
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Completed National Cyber Security Centre (NCSC)-certified postgraduate study gaining technical
+                        and practical cybersecurity capabilities.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-right"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <img src="./timeline-logos/rapidclean.webp" width="260" height="109" loading="lazy" decoding="async"
+                     alt="Rapid Clean UK logo" class="timeline-image">
+               </div>
+               <div class="timeline__event__date">
+                  Jan 2024 – Feb 2025
+               </div>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     Cleaning Operative &amp; Team Supervisor — Rapid Clean, UK
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Served as team manager and supervisor, delegating daily tasks and maintaining strict compliance
+                        with institutional quality standards.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type3" data-aos="zoom-out-up"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <img src="./timeline-logos/alliance.webp" width="225" height="225" loading="lazy" decoding="async"
+                     alt="Alliance Company UK logo" class="timeline-image">
+               </div>
+               <div class="timeline__event__date">
+                  Mar 2025 – Aug 2025
+               </div>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     Key Role-Based Security &amp; Maintenance Support — Alliance Company, UK
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Executed daily operational security and maintenance workflows, prioritizing critical tasks
+                        across facility work-fronts.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type1" data-aos="zoom-out-left"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <img src="./timeline-logos/homes247.webp" width="642" height="311" loading="lazy" decoding="async"
+                     alt="Homes247 Bangalore logo" class="timeline-image">
+               </div>
+               <div class="timeline__event__date">
+                  Dec 2025 – Jun 2026
+               </div>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     Angular / Ionic Software Engineer (Intern) — Homes247, Bangalore
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Developed responsive web and mobile applications aligned strictly with Figma UI/UX designs and
+                        compiled performance metrics, usability reports, and QA test results.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2" data-aos="zoom-out-down"
+               data-aos-easing="ease-in-sine">
+               <div class="timeline__event__icon">
+                  <img src="./timeline-logos/derby.webp" width="200" height="200" loading="lazy" decoding="async"
+                     alt="Derby Group logo" class="timeline-image">
+               </div>
+               <div class="timeline__event__date">
+                  Sep 2026 – Nov 2026
+               </div>
+               <div class="timeline__event__content">
+                  <div class="timeline__event__title">
+                     Sales Officer (Derby Group) — Wio DSA
+                  </div>
+                  <div class="timeline__event__description">
+                     <p>Acquired retail and business customers, onboarded clients for bank accounts and digital banking
+                        products, assisted with loan applications and credit inquiries, and resolved account issues,
+                        service requests, and compliance documentation (2.5 months probation).</p>
+                  </div>
                </div>
             </div>
          </div>
       </div>
-      </div>
-      </section>
-      <!-- contact -->
-      <div class="spacer-1" id="contact-anchor"></div>
-      <section id="contact">
-         <div class="container" data-aos="zoom-out-down" data-aos-offset="100" data-aos-easing="ease-in-sine">
-            <h2 class="display-4 description text-center">Contact Me</h2>
-	    <hr>
-            <!-- <form id="contact-form" method="POST" enctype="multipart/form-data" name="contact-form" action="https://formspree.io/f/xeqvaywp"> -->
-            <form id="contact-form" method="POST" enctype="multipart/form-data" name="contact-form" action="https://formsubmit.co/chrisbin95@gmail.com">
-               <!-- <form action="https://formsubmit.co/chrisbin95@gmail.com" method="POST" id="contact-form"></form> -->
-               <input type="text" name="_honey" style="display:none">
-               <input type="hidden" name="_next" value="https://chrisbin.vercel.app/submission-confirm.html">
-               <input type="hidden" name="_autoresponse" value="your custom message">
-               <input type="hidden" name="_template" value="table">
-               <div class="form-row">
-                  <div class="form-group col-md-6 mb-3">
-                     <label for="fname">First Name</label>
-                     <input type="text" class="form-control" id="fname" name="firstname" value="" placeholder="e.g. Frank" required>
-                     <div class="invalid-feedback">
-                        Please enter your first name.
-                     </div>
-                  </div>
-                  <div class="col-md-6 mb-3">
-                     <label for="lname">Last Name</label>
-                     <input type="text" class="form-control" id="lname" value="" placeholder="e.g. Thomas" name="lastname" required>
-                     <div class="invalid-feedback">
-                        Please enter your last name.
-                     </div>
-                  </div>
-               </div>
-               <div class="form-group row">
-                  <div class="col-12">
-                     <label for="email">Email</label>
-                     <input type="email" class="form-control" id="email" placeholder="yourmail@gmail.com" name="email" required>
-                     <div class="invalid-feedback">
-                        Please enter your email id.
-                     </div>
-                  </div>
-               </div>
-               <div class="mb-3">
-                  <label for="message">Leave a message.</label>
-                  <textarea class="form-control" id="message" placeholder="Type here.." name="message" required></textarea>
-                  <div class="invalid-feedback">
-                     Please fill out why you're reaching me!
-                  </div>
-               </div>
-               <div class="input-group wrap-input">
-                  <button class="btn submit" type="submit" id="submit-form">Submit</button>
-               </div>
-            </form>
-         </div>
-      </section>
-      <!-- Footer  -->
-      <footer class="text-center text-lg-start text-light" id="footer-main">
-         <div class="spacer"></div>
+   </section>
+   <!-- contact -->
+   <div class="spacer-1" id="contact-anchor"></div>
+   <section id="contact">
+      <div class="container" data-aos="zoom-out-down" data-aos-offset="100" data-aos-easing="ease-in-sine">
+         <h2 class="display-4 description text-center">Contact Me</h2>
          <hr>
-         <!-- Section: Links  -->
-         <section>
-            <div class="container text-left text-md-start mt-5">
-               <!-- Grid row -->
-               <div class="row mt-3">
-                  <!-- Grid column -->
-                  <div class="col-md-6 col-lg-4 col-xl-3 mx-auto mb-4">
-                     <!-- Content -->
-                     <h6 class="text-uppercase fw-bold mb-4 footer-lead">
-                        <i class="fas fa-male me-3"></i> Chrisbin Thomas
-                     </h6>
-                     <p>
-                        <b>Hello!</b> Thankyou for showing patience on visiting my Portfolio. Please Feel free to send an <a href="mailto:chrisbin95@gmail.com">Email <i class="fas fa-envelope"></i></a> &amp; let me know the queries.
-                     </p>
+         <!-- <form id="contact-form" method="POST" enctype="multipart/form-data" name="contact-form" action="https://formspree.io/f/xeqvaywp"> -->
+         <form id="contact-form" method="POST" enctype="multipart/form-data" name="contact-form"
+            action="https://formsubmit.co/chrisbin95@gmail.com">
+            <!-- <form action="https://formsubmit.co/chrisbin95@gmail.com" method="POST" id="contact-form"></form> -->
+            <input type="text" name="_honey" style="display:none">
+            <input type="hidden" name="_next" value="https://chrisbin.vercel.app/submission-confirm.html">
+            <input type="hidden" name="_autoresponse" value="your custom message">
+            <input type="hidden" name="_template" value="table">
+            <div class="form-row">
+               <div class="form-group col-md-6 mb-3">
+                  <label for="fname">First Name</label>
+                  <input type="text" class="form-control" id="fname" name="firstname" value="" placeholder="e.g. Frank"
+                     required>
+                  <div class="invalid-feedback">
+                     Please enter your first name.
                   </div>
-                  <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
-                     <!-- Links -->
-                     <h6 class="text-uppercase fw-bold mb-4 footer-lead">
-                        <i class="fas fa-link me-3"></i> Useful links
-                     </h6>
-                     
-                     <p>
-                        <a href="#top", class="text-reset useful-links"><i class="fas fa-caret-right" id="caret-link"></i> Top of Page</a>
-                     </p>
-                     <p>
-                        <a href="#about-anchor" class="text-reset useful-links"><i class="fas fa-caret-right" id="caret-link"></i> About Me</a>
-                     </p>
-                     <p>
-                        <a href="#projects-anchor" class="text-reset useful-links"><i class="fas fa-caret-right" id="caret-link"></i> Projects</a>
-                     </p>
-                     <p>
-                        <a href="#contact-anchor" class="text-reset useful-links"><i class="fas fa-caret-right" id="caret-link"></i> Contact</a>
-                     </p>
+               </div>
+               <div class="col-md-6 mb-3">
+                  <label for="lname">Last Name</label>
+                  <input type="text" class="form-control" id="lname" value="" placeholder="e.g. Thomas" name="lastname"
+                     required>
+                  <div class="invalid-feedback">
+                     Please enter your last name.
                   </div>
-                  <!-- Grid column -->
-                  <!-- Grid column -->
-                  <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
-                     <!-- Links -->
-                     <h6 class="text-uppercase fw-bold mb-4 footer-lead">
-                        <i class="fas fa-address-book"></i> Contact Me
-                     </h6>
-                     <p><i class="fas fa-home me-3" id="home"></i> Bangalore, IND </p>
-                     <p>
-                        <a href="mailto:chrisbin95@gmail.com" class="text-reset no-underline">
-                        <i class="fas fa-envelope me-3" id="mail"></i>
-                        chrisbin95@gmail.com</a>
-                     </p>
-                     <p><i class="fas fa-phone me-3" id="phone"></i> <a href="tel:+971581375625" class="text-reset no-underline">+971 58 137 5625</a> (UAE)</p>
-                     <p><i class="fas fa-phone me-3" id="phone"></i> <a href="tel:+919744569679" class="text-reset no-underline">+919744569679</a> (IND)</p>
-		     <p><i class="fab fa-whatsapp me-3" id="phone"></i> <a href="https://wa.me/+919744569679" class="text-reset no-underline" target="_blank" rel="noopener">Chat on Whatsapp</a></p>
-                     <p>
-                        <a class="text-reset no-underline" href="./pdf.html" target="_blank">
-                        <i class="fas fa-file me-3" id="mail"></i>
-                        View Resume</a> or <a class="text-reset no-underline" href="./images/Chrisbin%20Thomas%20Resume%202025.pdf">Download</a>
-                     </p>
-                  </div>
-                  <!-- Grid row -->
                </div>
             </div>
-         </section>
-         <!-- Section: Links  -->
-         <!-- Copyright -->
-         <div id="socials">
-         <a href="https://www.facebook.com/chrisbin.thomas" class="me-4 text-reset social-href" target="_blank" rel="noopener">
-         <i class="fab fa-facebook fa-2x social"></i>
-         </a>
-         <a href="https://www.instagram.com/gazerchris.xcv" class="me-4 text-reset social-href" target="_blank" rel="noopener">
-         <i class="fab fa-instagram fa-2x social"></i>
-         </a>
-         <a href="https://www.linkedin.com/in/chrisbin-thomas-334744195" class="me-4 text-reset social-href" target="_blank" rel="noopener">
-         <i class="fab fa-linkedin fa-2x social"></i>
-         </a>
-         <a href="https://github.com/chrisbin95" class="me-4 text-reset social-href" target="_blank" rel="noopener">
-         <i class="fab fa-github fa-2x social"></i>
-         </a>
-         <a href="https://soundcloud.com/chrisbin-thomas" class="me-4 text-reset social-href" target="_blank" rel="noopener">
-         <i class="fab fa-soundcloud fa-2x social"></i>
-         </a>
+            <div class="form-group row">
+               <div class="col-12">
+                  <label for="email">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="yourmail@gmail.com" name="email"
+                     required>
+                  <div class="invalid-feedback">
+                     Please enter your email id.
+                  </div>
+               </div>
+            </div>
+            <div class="mb-3">
+               <label for="message">Leave a message.</label>
+               <textarea class="form-control" id="message" placeholder="Type here.." name="message" required></textarea>
+               <div class="invalid-feedback">
+                  Please fill out why you're reaching me!
+               </div>
+            </div>
+            <div class="input-group wrap-input">
+               <button class="btn submit" type="submit" id="submit-form">Submit</button>
+            </div>
+         </form>
+      </div>
+   </section>
+   <!-- Footer  -->
+   <footer class="text-center text-lg-start text-light" id="footer-main">
+      <div class="spacer"></div>
+      <hr>
+      <!-- Section: Links  -->
+      <section>
+         <div class="container text-left text-md-start mt-5">
+            <!-- Grid row -->
+            <div class="row mt-3">
+               <!-- Grid column -->
+               <div class="col-md-6 col-lg-4 col-xl-3 mx-auto mb-4">
+                  <!-- Content -->
+                  <h2 class="h6 text-uppercase fw-bold mb-4 footer-lead">
+                     <i class="fas fa-male me-3" aria-hidden="true"></i> Chrisbin Thomas
+                  </h2>
+                  <p>
+                     <b>Hello!</b> Thankyou for showing patience on visiting my Portfolio. Please Feel free to send an
+                     <a href="mailto:chrisbin95@gmail.com">Email <i class="fas fa-envelope" aria-hidden="true"></i></a>
+                     &amp; let me know
+                     the queries.
+                  </p>
+               </div>
+               <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                  <!-- Links -->
+                  <h2 class="h6 text-uppercase fw-bold mb-4 footer-lead">
+                     <i class="fas fa-link me-3" aria-hidden="true"></i> Useful links
+                  </h2>
+
+                  <p>
+                     <a href="#top" class="text-reset useful-links"><i class="fas fa-caret-right caret-link"
+                           aria-hidden="true"></i>
+                        Top of Page</a>
+                  </p>
+                  <p>
+                     <a href="#about-anchor" class="text-reset useful-links"><i class="fas fa-caret-right caret-link"
+                           aria-hidden="true"></i> About Me</a>
+                  </p>
+                  <p>
+                     <a href="#projects-anchor" class="text-reset useful-links"><i class="fas fa-caret-right caret-link"
+                           aria-hidden="true"></i> Projects</a>
+                  </p>
+                  <p>
+                     <a href="#contact-anchor" class="text-reset useful-links"><i class="fas fa-caret-right caret-link"
+                           aria-hidden="true"></i> Contact</a>
+                  </p>
+               </div>
+               <!-- Grid column -->
+               <!-- Grid column -->
+               <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                  <!-- Links -->
+                  <h2 class="h6 text-uppercase fw-bold mb-4 footer-lead">
+                     <i class="fas fa-address-book" aria-hidden="true"></i> Contact Me
+                  </h2>
+                  <p><i class="fas fa-home me-3 footer-icon" aria-hidden="true"></i> Dubai, UAE </p>
+                  <p>
+                     <a href="mailto:chrisbin95@gmail.com" class="text-reset no-underline">
+                        <i class="fas fa-envelope me-3 footer-icon" aria-hidden="true"></i>
+                        chrisbin95@gmail.com</a>
+                  </p>
+                  <p><i class="fas fa-phone me-3 footer-icon" aria-hidden="true"></i> <a href="tel:+971581375625"
+                        class="text-reset no-underline">+971 58 137 5625</a> (UAE)</p>
+                  <p><i class="fas fa-phone me-3 footer-icon" aria-hidden="true"></i> <a href="tel:+919744569679"
+                        class="text-reset no-underline">+919744569679</a> (IND)</p>
+                  <p><i class="fab fa-whatsapp me-3 footer-icon" aria-hidden="true"></i> <a
+                        href="https://wa.me/+919744569679" class="text-reset no-underline" target="_blank"
+                        rel="noopener">Chat on Whatsapp</a></p>
+                  <p>
+                     <a class="text-reset no-underline" href="./pdf.html" target="_blank">
+                        <i class="fas fa-file me-3 footer-icon" aria-hidden="true"></i>
+                        View Resume</a> or <a class="text-reset no-underline"
+                        href="./images/Chrisbin%20Thomas%20Resume%202025.pdf">Download</a>
+                  </p>
+               </div>
+               <!-- Grid row -->
+            </div>
          </div>
-	 <!-- Copyright -->
-         <div class="text-center p-2" id="copyright">&copy; 2021 - <span id="current-year">2026</span> | Copyright &#8758;
-            <a class="fw-bold copyright-text" href="#" onclick="matrixBg()">Chrisbin Thomas</a>
-         </div>
-         <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
-	 <!--Counter-->
-         <div class="counter text-center py-3">
+      </section>
+      <!-- Section: Links  -->
+      <!-- Copyright -->
+      <div id="socials">
+         <a href="https://www.facebook.com/chrisbin.thomas" class="me-4 text-reset social-href" target="_blank"
+            rel="noopener" aria-label="Facebook profile">
+            <i class="fab fa-facebook fa-2x social" aria-hidden="true"></i>
+         </a>
+         <a href="https://www.instagram.com/gazerchris.xcv" class="me-4 text-reset social-href" target="_blank"
+            rel="noopener" aria-label="Instagram profile">
+            <i class="fab fa-instagram fa-2x social" aria-hidden="true"></i>
+         </a>
+         <a href="https://www.linkedin.com/in/chrisbin-thomas-334744195" class="me-4 text-reset social-href"
+            target="_blank" rel="noopener" aria-label="LinkedIn profile">
+            <i class="fab fa-linkedin fa-2x social" aria-hidden="true"></i>
+         </a>
+         <a href="https://github.com/chrisbin95" class="me-4 text-reset social-href" target="_blank" rel="noopener"
+            aria-label="GitHub profile">
+            <i class="fab fa-github fa-2x social" aria-hidden="true"></i>
+         </a>
+         <a href="https://soundcloud.com/chrisbin-thomas" class="me-4 text-reset social-href" target="_blank"
+            rel="noopener" aria-label="SoundCloud profile">
+            <i class="fab fa-soundcloud fa-2x social" aria-hidden="true"></i>
+         </a>
+      </div>
+      <!-- Copyright -->
+      <div class="text-center p-2" id="copyright">&copy; 2021 - <span id="current-year">2026</span> | Copyright &#8758;
+         <a class="fw-bold copyright-text" href="#" onclick="matrixBg()">Chrisbin Thomas</a>
+      </div>
+      <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+      <!--Counter-->
+      <div class="counter text-center py-3">
          <div class="head">
-			<a href="https://hits.sh/chrisbin95.github.io/Portfolio/"><img alt="Hits" src="https://hits.sh/chrisbin95.github.io/Portfolio.svg?color=05014ae6&labelColor=435add"/></a>
-			<form action="https://www.google.com/search" method="get" style="padding-top: 4px;"> <fieldset> <input type="hidden" name="sitesearch" value="https://github.com/chrisbin95/Portfolio/" /> 
-            <input title="google search" placeholder="type here" type="text" name="q" size="31" maxlength="255" value="" style="background-color: #ffffff21;color:#fff"> <input type="submit" value="Search" /> </fieldset> </form>
+            <a href="https://hits.sh/chrisbin95.github.io/Portfolio/"><img alt="Hits"
+                  src="https://hits.sh/chrisbin95.github.io/Portfolio.svg?color=05014ae6&labelColor=435add" /></a>
+            <form action="https://www.google.com/search" method="get" style="padding-top: 4px;">
+               <fieldset> <input type="hidden" name="sitesearch" value="https://chrisbin.vercel.app/" />
+                  <input title="google search" aria-label="Search portfolio on Google" placeholder="type here"
+                     type="text" name="q" size="31" maxlength="255" value=""
+                     style="background-color: #ffffff21;color:#fff"> <input type="submit" value="Search" />
+               </fieldset>
+            </form>
             <!--<a href='http://www.freevisitorcounters.com'; color:"transparent";>freevisitorcounters.com</a>-->
-		</div>     
-	 </div>
-	 <!--END Counter-->
-         <!-- END Footer -->
-      </footer>
-      <!--<div><a href='http://www.freevisitorcounters.com'>freevisitorcounters.com</a></div>-->
-      <!--<script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=e22cf8cb125c8be5dad9ba830e42539cb02ccffe'></script>
+         </div>
+      </div>
+      <!--END Counter-->
+      <!-- END Footer -->
+   </footer>
+   <!--<div><a href='http://www.freevisitorcounters.com'>freevisitorcounters.com</a></div>-->
+   <!--<script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=e22cf8cb125c8be5dad9ba830e42539cb02ccffe'></script>
       <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1024573/t/13"></script>-->
-      <script>
-         window.onscroll = function() {myFunction()};
-         var navbar = document.getElementById("navbar-main");
-         var sticky = navbar.offsetTop;
-         function myFunction() {
-              if (window.pageYOffset >= 522) {
-                navbar.classList.add("fixed");
-              } else {
-                navbar.classList.remove("fixed");
-           }
-         };
-         </script>
-      <!--Script links-->
-      <script src="./js/preloader.js"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.7/js/tether.min.js"></script>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/popmotion/9.3.5/popmotion.global.min.js" integrity="sha512-lCA8fXX15HqEtY3PWLzRz7ABdGk3JUxYavDD7PvoR2WtMMcZI2gZ3u766lCwaHeMPRPZoRLLEcYq1MYpl1kgQQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-      <script src="./js/form.js"></script>
-      <script src="./js/test.js"></script>
-      <script src="./js/animations.js"></script>
-      <script src="./js/visitors.js"></script>
-   </body>
+   <script>
+      var navbar = document.getElementById("navbar-main");
+      function myFunction() {
+         if (window.pageYOffset >= 522) {
+            navbar.classList.add("fixed");
+         } else {
+            navbar.classList.remove("fixed");
+         }
+      }
+      window.addEventListener("scroll", myFunction, { passive: true });
+   </script>
+   <!--Script links-->
+   <script src="./js/preloader.js" defer></script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js" defer></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/popmotion/9.3.5/popmotion.global.min.js"
+      integrity="sha512-lCA8fXX15HqEtY3PWLzRz7ABdGk3JUxYavDD7PvoR2WtMMcZI2gZ3u766lCwaHeMPRPZoRLLEcYq1MYpl1kgQQ=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+   <script src="./js/form.js" defer></script>
+   <script src="./js/test.js" defer></script>
+   <script src="./js/animations.js" defer></script>
+   <script src="./js/visitors.js" defer></script>
+</body>
+
 </html>
 <!-- UPDATED AND MAINTAINED BY @CHRISBIN_THOMAS-->
-
-
-
-

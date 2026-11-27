@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@700&display=swap');
-@import url(https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap);
 #about,
 #cover,
 h1,
@@ -42,7 +40,7 @@ a {
     color: #006aff
 }
 
-a:hover{
+a:hover {
     text-decoration: unset;
 }
 
@@ -62,6 +60,18 @@ body::-webkit-scrollbar-thumb {
     background-color: #0f13e4
 }
 
+body {
+    font-family: Poppins, 'Fira Sans', sans-serif;
+    background-color: #020105;
+    background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)) center center/cover no-repeat fixed, url('../images/header-img.webp') center center/cover no-repeat fixed
+}
+
+@media (max-width:768px) {
+    body {
+        background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)) center center/cover no-repeat fixed, url('../images/header-img-mobile.webp') center center/cover no-repeat fixed
+    }
+}
+
 @media (pointer:none),
 (pointer:coarse) {
     body {
@@ -69,15 +79,10 @@ body::-webkit-scrollbar-thumb {
         background-image: none;
         background: linear-gradient(147deg, #020105 20%, #10062c 100%) center center no-repeat !important
     }
-    #cover {
-        background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .7)) 0 0/cover, url('../images/header-img.jpg') center center/cover no-repeat
-    }
-}
 
-body {
-    font-family: Poppins, 'Fira Sans', sans-serif;
-    background-image: linear-gradient(147deg, #000 60%, #110733 150%);
-    background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)) center center/cover no-repeat fixed, url('../images/header-img.jpg') center center/cover no-repeat fixed
+    #cover {
+        background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .7)) 0 0/cover, url('../images/header-img-mobile.webp') center center/cover no-repeat
+    }
 }
 
 .logo-text {
@@ -91,6 +96,18 @@ a.nav-link {
 
 .navbar {
     background-color: rgba(5, 1, 74, .9) !important
+}
+
+@media (min-width:992px) and (max-width:1199px) {
+    .logo-text {
+        font-size: 1.5rem;
+        white-space: nowrap
+    }
+
+    a.nav-link {
+        font-size: 1.25rem;
+        margin: 2px .45rem 0
+    }
 }
 
 .effect-underline:after {
@@ -183,22 +200,27 @@ section:not(#cover) {
 
 .spacer,
 .spacer-1 {
-    height: 5rem
+    height: 5rem;
+    scroll-margin-top: 5rem
 }
 
 @media (max-width:500px) {
     .logo-text {
-        font-size: 1.8rem
+        font-size: 1.4rem
     }
+
     .spacer,
     .spacer-1 {
-        height: 0
+        height: 4.5rem
     }
 }
 
 .card img {
-    max-width: 400px;
-    border: 5px solid grey
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 5px solid rgb(110 109 123 / 50%)
 }
 
 .card img:hover {
@@ -221,7 +243,11 @@ section:not(#cover) {
     text-align: center
 }
 
-@media (max-width:575px) {
+.card-columns {
+    column-count: 1 !important
+}
+
+@media (min-width:768px) {
     .card-columns {
         -webkit-column-count: 2 !important;
         -moz-column-count: 2 !important;
@@ -229,16 +255,10 @@ section:not(#cover) {
     }
 }
 
-@media (max-width:768px) {
+@media (min-width:1200px) {
     .card-columns {
-        -webkit-column-count: 1 !important;
-        -moz-column-count: 1 !important;
-        column-count: 1 !important
-    }
-}
-
-@media (min-width:576px) {
-    .card-columns {
+        -webkit-column-count: 3 !important;
+        -moz-column-count: 3 !important;
         column-count: 3 !important
     }
 }
@@ -287,16 +307,19 @@ span.project-title {
     0% {
         color: #16098d
     }
+
     100%,
     20% {
         color: #584fa8;
         text-shadow: 0 0 5px #232323
     }
+
     40%,
     80% {
         color: #b9b6d7;
         text-shadow: 0 0 4px #848484
     }
+
     60% {
         color: #f4f4f5;
         text-shadow: 0 0 3px #f4f4f5
@@ -320,7 +343,7 @@ hr {
     }
 }
 
-#caret-link {
+.caret-link {
     color: grey
 }
 
@@ -345,9 +368,7 @@ input:-webkit-autofill:hover {
     -webkit-text-fill-color: white
 }
 
-#home,
-#mail,
-#phone {
+.footer-icon {
     color: #4962f5;
     margin-right: .5rem
 }
@@ -369,13 +390,18 @@ input:-webkit-autofill:hover {
 }
 
 .timeline__event {
+    display: flex;
+    flex-direction: column;
     margin: 30px 0;
     border-radius: 6px;
     width: 100%
 }
 
-.timeline__event:nth-child(odd) {
-    flex-direction: column
+.timeline__event>.timeline__event {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    margin: 20px 0
 }
 
 .timeline__event:nth-child(odd) .timeline__event__icon:before {
@@ -423,27 +449,34 @@ input:-webkit-autofill:hover {
 
 .timeline__event__date {
     color: #20cab9;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
+    line-height: 1.3;
     font-weight: 600;
     background: #555ac0af;
     display: flex;
     align-items: center;
     justify-content: center;
-    white-space: nowrap;
-    padding: 0 20px;
+    text-align: center;
+    flex: 0 0 230px;
+    min-width: 230px;
+    white-space: normal;
+    padding: 12px 16px;
 }
 
 .timeline__event__icon {
+    display: flex;
     align-items: center;
     justify-content: center;
+    align-self: center;
+    flex: 0 0 84px;
+    width: 84px;
+    height: 84px;
+    padding: 10px;
+    margin: 0 16px 0 0;
     color: #1ba799;
-    padding: 40px;
-    margin: 0 20px;
     background: #2546b3;
     border-radius: 100%;
-    width: 40px;
-    height: 40px;
-    margin: 10px
+    overflow: hidden
 }
 
 .count,
@@ -514,7 +547,7 @@ input:-webkit-autofill:hover {
 }
 
 .timeline__event--type2 .timeline__event__title {
-    color: #555ac0
+    color: #87bbfe
 }
 
 .timeline__event--type3:after,
@@ -560,10 +593,15 @@ input:-webkit-autofill:hover {
 
 .counter {
     width: 100%;
-    height: 55px;
+    min-height: 55px;
+    height: auto;
     padding: 2px;
     background: radial-gradient(circle, #0902963d, #10062b00) !important;
     z-index: 999
+}
+
+.counter input[type="text"] {
+    max-width: 72vw
 }
 
 @-webkit-keyframes fillLeft {
@@ -609,42 +647,67 @@ input:-webkit-autofill:hover {
 }
 
 .timeline-image {
-    max-width: 70px
+    width: auto;
+    height: auto;
+    max-width: 64px;
+    max-height: 64px;
+    object-fit: contain;
+    display: block
 }
 
-@media (max-width:786px) {
-    .timeline__event {
+@media (max-width:768px) {
+
+    .timeline__event,
+    .timeline__event>.timeline__event {
         flex-direction: column;
-        align-self: center
-    }
-    .timeline__event__content {
+        align-self: center;
         width: 100%
     }
+
+    .timeline__event__content {
+        width: 100%;
+        overflow-wrap: break-word
+    }
+
     .timeline__event__icon {
         border-radius: 6px 6px 0 0;
+        flex: none;
         width: 100%;
+        height: 88px;
+        padding: 12px;
         margin: 0;
         box-shadow: none
     }
+
     .timeline__event:nth-child(odd) .timeline__event__date,
     .timeline__event__date {
         border-radius: 0;
-        padding: 20px
+        flex: none;
+        width: 100%;
+        min-width: 0;
+        padding: 16px 20px;
+        white-space: normal;
+        text-align: center;
+        font-size: 1.25rem
     }
+
+    .timeline__event__title {
+        overflow-wrap: break-word
+    }
+
     .timeline__event__icon:after,
     .timeline__event__icon:before {
         display: none
     }
+
     .timeline__event:nth-child(odd) {
         flex-direction: column;
         align-self: center
     }
+
     .timeline__event:nth-child(odd) .timeline__event__icon {
         border-radius: 6px 6px 0 0;
         margin: 0
-    }
-    .timeline__event {
-        width: 100%
     }
 }
 
@@ -657,7 +720,14 @@ input:-webkit-autofill:hover {
     margin-right: 5rem
 }
 
-@media (max-width:1000px) {
+@media (max-width:1199px) {
+    #projects {
+        margin-left: 1.5rem !important;
+        margin-right: 1.5rem !important
+    }
+}
+
+@media (max-width:991px) {
     #projects {
         margin-left: 0 !important;
         margin-right: 0 !important
@@ -667,7 +737,7 @@ input:-webkit-autofill:hover {
 #canv {
     display: none;
     margin: 0;
-    width: 100vw;
+    width: 100%;
     z-index: -1
 }
 
@@ -677,15 +747,9 @@ input:-webkit-autofill:hover {
     z-index: 9999 !important
 }
 
-.card img {
-    max-width: 400px;
-    max-height: 300px;
-    height: 250px;
-    border: 5px solid rgb(110 109 123 / 50%);
-}
-
 .container-cursor {
-    height: 10vh;
+    min-height: 4.5rem;
+    height: auto;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -695,10 +759,10 @@ input:-webkit-autofill:hover {
     font-family: 'Inconsolata', monospace;
     font-size: 2rem;
     padding: 0.5rem;
+    margin-bottom: 0;
     font-weight: 700;
     letter-spacing: 0.13rem;
     text-align: center;
-    overflow: hidden;
 }
 
 .container-cursor p span.typed-text {
@@ -706,7 +770,8 @@ input:-webkit-autofill:hover {
     color: #4962f5;
 }
 
-.container-cursor p span.cursor {
+.container-cursor p span.cursor,
+.overview-typed span.cursor {
     display: inline-block;
     background-color: #ccc;
     margin-left: 0.1rem;
@@ -714,7 +779,8 @@ input:-webkit-autofill:hover {
     animation: blink 1s infinite;
 }
 
-.container-cursor p span.cursor.typing {
+.container-cursor p span.cursor.typing,
+.overview-typed span.cursor.typing {
     animation: none;
 }
 
@@ -722,15 +788,19 @@ input:-webkit-autofill:hover {
     0% {
         background-color: #ccc;
     }
+
     49% {
         background-color: #ccc;
     }
+
     50% {
         background-color: transparent;
     }
+
     99% {
         background-color: transparent;
     }
+
     100% {
         background-color: #ccc;
     }
@@ -740,13 +810,31 @@ input:-webkit-autofill:hover {
     .card-columns .card {
         display: inline-block !important;
         width: 100% !important;
-        min-height: 700px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    #cover {
+        min-height: 90vh;
+        height: auto;
+        padding: 3rem 0;
+    }
+
+    .container-cursor p {
+        font-size: 1.35rem;
+        letter-spacing: 0.06rem;
     }
 }
 
 @media (max-width: 400px) {
-    .navbar-text {
-        display: none;
+    .logo-text {
+        font-size: 1.15rem;
+        white-space: nowrap;
+    }
+
+    .container-cursor p {
+        font-size: 1.15rem;
+        letter-spacing: 0.04rem;
     }
 }
 
@@ -774,7 +862,12 @@ input:-webkit-autofill:hover {
     0% {
         transform: translateX(0);
     }
+
     100% {
         transform: translateX(-100%);
     }
+}
+
+#footer-main {
+    padding-bottom: 1rem;
 }
